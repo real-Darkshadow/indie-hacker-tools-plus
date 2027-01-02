@@ -267,6 +267,7 @@
 | [Tavily](https://tavily.com/) | **AI 搜索专家**。专为 LLM 和 Agent 设计的搜索引擎，返回清洗后的、对模型友好的结构化数据。 |
 | [Exa (Metaphor)](https://exa.ai/) | **神经搜索**。基于神经网络的搜索引擎，擅长通过语义相似度寻找高质量网页链接。 |
 | [Jina Reader](https://r.jina.ai/) | **网页转 Markdown**。将网页内容转化为精简的 Markdown 格式，极大提升 RAG 的检索效率。 |
+| [Verpeak](https://verpeak.com) | **AI 搜索可见性与 GEO 审计**。追踪 ChatGPT、Perplexity、Claude 等 10 个 AI 引擎的品牌引用，并提供免费的 42 项 AI 爬虫 WAF 状态与 `/llms.txt` 检测工具。 |
 
 ### 现代 AI 编辑器与 Agent (Modern IDEs & Agents)
 
